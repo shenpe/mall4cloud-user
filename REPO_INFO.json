@@ -1,0 +1,19 @@
+{
+  "name": "mall4cloud-user",
+  "system": "mall4cloud",
+  "role": "SERVICE",
+  "description": "用户服务：用户资料、收货地址、行政区域。",
+  "techStack": "Java 17 / Spring Boot 4.0.3 / Spring Cloud / Nacos / Maven",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests package",
+  "testCommand": "mvn -q test",
+  "dependsOn": [
+    "mall4cloud-common-api"
+  ],
+  "modules": [
+    "mall4cloud-user"
+  ],
+  "language": "Java",
+  "port": 9105
+}
